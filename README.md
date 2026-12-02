@@ -25,7 +25,37 @@ Proje yalnızca temel CRUD işlemlerini değil; CQRS, Event-Driven Architecture,
 
 ---
 
+# 📸 Ekran Görüntüleri
 
+## Dashboard
+
+Inventra yönetim paneli üzerinden ürün, depo, tedarikçi, stok hareketleri ve kritik stok bilgileri takip edilebilir.
+
+<img width="1788" height="1536" alt="1781787642702" src="https://github.com/user-attachments/assets/e084f805-6914-416a-8732-95807dab1ea7" />
+
+
+## Audit Logları
+
+Sistemde gerçekleştirilen işlemler kullanıcı, olay ve tarih bilgileriyle kayıt altına alınmaktadır.
+
+<img width="1714" height="1536" alt="1781787642011" src="https://github.com/user-attachments/assets/ebc61bad-c9a4-4735-8b2d-1b693321ab68" />
+
+
+## RabbitMQ Management
+
+RabbitMQ Management Paneli üzerinden mesajlaşma altyapısı, bağlantılar, kanallar, exchange ve queue bilgileri takip edilebilmektedir.
+
+<img width="1655" height="1536" alt="1781787641907" src="https://github.com/user-attachments/assets/7c12056f-752b-4a74-8cc8-55a96d3420c0" />
+
+
+## Seq - Structured Logging
+
+Seq üzerinden uygulamanın log kayıtları, HTTP istekleri, CQRS işlemleri ve sistem aktiviteleri izlenebilmektedir.
+
+<img width="2048" height="1052" alt="1781787642532" src="https://github.com/user-attachments/assets/e784aaf7-b695-4467-8573-7b0053220e8a" />
+
+
+---
 
 # 🏗️ Kullanılan Teknolojiler
 
@@ -57,6 +87,12 @@ Proje yalnızca temel CRUD işlemlerini değil; CQRS, Event-Driven Architecture,
 * RabbitMQ
 * MassTransit
 * OpenAI API
+
+## Logging & Monitoring
+
+* Seq
+* Structured Logging
+* RabbitMQ Management
 
 ---
 
